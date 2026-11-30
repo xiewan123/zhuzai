@@ -15,7 +15,7 @@ proxies:
   servername: freeceshi6.frii.site
   network: ws
   ws-opts:
-    path: /?TELEGRAM---MARAMBASHI---MARAMBASHI---MARAMBASHI---MARAMBASHI
+    path: /?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
     headers:
       Host: freeceshi6.frii.site
 - name: 🇳🇿 NZ 02 - xiaohe
